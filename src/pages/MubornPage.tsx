@@ -4,7 +4,6 @@ import { ArrowUpRight, X } from "lucide-react";
 import {
   MUBORN_ABOUT,
   MUBORN_INTENT,
-  ADVISOR_MESSAGES,
   DINOZ_WORK,
   SEMOKKEUT_WORK,
 } from "@/data/content";
@@ -171,77 +170,10 @@ export default function MubornPage() {
         </div>
       </section>
 
-      {/* 04. ADVISING PROFESSORS' MESSAGES */}
-      <section className="py-20 sm:py-28 bg-[#FAF9F4] border-b border-[#1D3C63]/16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
-          <SectionFolio
-            index="04"
-            title="지도교수 인사말"
-            meta="ADVISING PROFESSORS · 2026 MU:BORN"
-          />
-
-          <div className="space-y-8">
-            {ADVISOR_MESSAGES.map((advisor, idx) => (
-              <article
-                key={advisor.id}
-                className="bg-white border border-[#1D3C63]/16 p-6 sm:p-10 grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-10 items-start"
-              >
-                <div className="md:col-span-4 lg:col-span-3 space-y-3">
-                  <button
-                    type="button"
-                    onClick={() =>
-                      setLightbox({
-                        year: advisor.role,
-                        title: advisor.name,
-                        image: advisor.image,
-                      })
-                    }
-                    className="group block w-full text-left focus:outline-none"
-                  >
-                    <div className="aspect-[4/5] w-full overflow-hidden bg-neutral-100 border border-[#1D3C63]/12">
-                      <img
-                        src={advisor.image}
-                        alt={`${advisor.role} ${advisor.name}`}
-                        loading="lazy"
-                        className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
-                      />
-                    </div>
-                  </button>
-                  <div className="pt-2.5 border-t border-[#1D3C63]/16 flex items-baseline justify-between gap-2">
-                    <span className="print-num text-[11px] font-semibold text-[#1D3C63]/55">
-                      0{idx + 1} · {advisor.role}
-                    </span>
-                    <span className="text-base font-bold text-[#1D3C63]">{advisor.name}</span>
-                  </div>
-                </div>
-
-                <div className="md:col-span-8 lg:col-span-9 space-y-5 md:border-l md:border-[#1D3C63]/12 md:pl-10">
-                  <div className="space-y-1.5">
-                    <span className="print-eyebrow text-[#1D3C63]/45">
-                      MESSAGE FROM ADVISOR
-                    </span>
-                    {advisor.title && (
-                      <h3 className="text-xl sm:text-2xl font-bold text-[#1D3C63] print-display">
-                        「{advisor.title}」
-                      </h3>
-                    )}
-                  </div>
-                  <div className="print-measure print-body text-[#1D3C63]/85 space-y-4 text-[14.5px] sm:text-[15px] leading-[1.88]">
-                    {advisor.paragraphs.map((p, pIdx) => (
-                      <p key={pIdx}>{p}</p>
-                    ))}
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 05. MU:BORN HISTORY (2016 - 2026) — Crisp Sharp Plate Archive matching image1.png! */}
+      {/* 04. MU:BORN HISTORY (2016 - 2026) — Crisp Sharp Plate Archive matching image1.png! */}
       <section className="py-24 sm:py-32 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
-          <SectionFolio index="05" title="MU:BORN HISTORY" meta="ARCHIVE 2016 – 2026" />
+          <SectionFolio index="04" title="MU:BORN HISTORY" meta="ARCHIVE 2016 – 2026" />
 
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-x-7 gap-y-12">
             {mediaManifest.history.map((item) => (
