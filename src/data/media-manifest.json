@@ -396,14 +396,14 @@
       "role": "지도교수",
       "name": "우진하 교수님",
       "image": "/media/creative/dinoz-47.webp",
-      "noPhoto": true
+      "noPhoto": false
     },
     {
       "order": 48,
       "role": "지도교수",
       "name": "신은경 교수님",
       "image": "/media/creative/dinoz-48.webp",
-      "noPhoto": true
+      "noPhoto": false
     }
   ],
   "semokkeutCreative": [
@@ -720,14 +720,14 @@
       "role": "지도교수",
       "name": "우진하 교수님",
       "image": "/media/creative/semokkeut-45.webp",
-      "noPhoto": true
+      "noPhoto": false
     },
     {
       "order": 46,
       "role": "지도교수",
       "name": "신은경 교수님",
       "image": "/media/creative/semokkeut-46.webp",
-      "noPhoto": true
+      "noPhoto": false
     }
   ],
   "history": [

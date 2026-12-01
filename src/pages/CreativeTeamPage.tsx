@@ -2,7 +2,7 @@ import { useState, useMemo } from "react";
 import { useSearchParams } from "react-router-dom";
 import { Search, X } from "lucide-react";
 import mediaManifest from "@/data/media-manifest.json";
-import { DINOZ_WORK, SEMOKKEUT_WORK } from "@/data/content";
+import { DINOZ_WORK, SEMOKKEUT_WORK, ADVISOR_MESSAGES } from "@/data/content";
 import { LOGOS } from "@/data/logos";
 import { SectionFolio } from "@/components/CuteArt";
 
@@ -175,31 +175,62 @@ export default function CreativeTeamPage() {
               </h2>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-x-8 gap-y-11 max-w-4xl">
-              {ADVISORS.map((member) => (
-                <button
-                  key={`advisor-${member.order}-${member.name}`}
-                  type="button"
-                  onClick={() => setSelected(member)}
-                  className="group text-left focus:outline-none"
+            <div className="space-y-8">
+              {ADVISOR_MESSAGES.map((advisor, idx) => (
+                <article
+                  key={`advisor-${advisor.id}`}
+                  className="bg-white border border-[#1D3C63]/16 p-6 sm:p-10 grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-10 items-start"
                 >
-                  <div className="aspect-[4/4.6] w-full overflow-hidden bg-neutral-200 border border-[#1D3C63]/12">
-                    <img
-                      src={member.image}
-                      alt={`${member.role} ${member.name}`}
-                      loading="lazy"
-                      className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
-                    />
+                  <div className="md:col-span-4 lg:col-span-3 space-y-3">
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setSelected({
+                          order: idx + 1,
+                          role: advisor.role,
+                          name: advisor.name,
+                          image: advisor.image,
+                        })
+                      }
+                      className="group block w-full text-left focus:outline-none"
+                    >
+                      <div className="aspect-[4/5] w-full overflow-hidden bg-neutral-100 border border-[#1D3C63]/12">
+                        <img
+                          src={advisor.image}
+                          alt={`${advisor.role} ${advisor.name}`}
+                          loading="lazy"
+                          className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+                        />
+                      </div>
+                    </button>
+                    <div className="pt-2.5 border-t border-[#1D3C63]/16 flex items-baseline justify-between gap-2">
+                      <span className="print-num text-[11px] font-semibold text-[#1D3C63]/55">
+                        0{idx + 1} · {advisor.role}
+                      </span>
+                      <span className="text-base font-bold text-[#1D3C63] shrink-0">
+                        {advisor.name}
+                      </span>
+                    </div>
                   </div>
-                  <div className="mt-3 pt-2.5 border-t border-[#1D3C63]/16 flex items-baseline justify-between gap-2">
-                    <span className="text-xs text-[#1D3C63]/60 font-medium truncate">
-                      {member.role}
-                    </span>
-                    <span className="text-[16px] font-bold text-[#1D3C63] shrink-0">
-                      {member.name}
-                    </span>
+
+                  <div className="md:col-span-8 lg:col-span-9 space-y-5 md:border-l md:border-[#1D3C63]/12 md:pl-10">
+                    <div className="space-y-1.5">
+                      <span className="print-eyebrow text-[#1D3C63]/45">
+                        MESSAGE FROM ADVISOR
+                      </span>
+                      {advisor.title && (
+                        <h3 className="text-xl sm:text-2xl font-bold text-[#1D3C63] print-display">
+                          「{advisor.title}」
+                        </h3>
+                      )}
+                    </div>
+                    <div className="print-measure print-body text-[#1D3C63]/85 space-y-4 text-[14.5px] sm:text-[15px] leading-[1.88]">
+                      {advisor.paragraphs.map((p, pIdx) => (
+                        <p key={pIdx}>{p}</p>
+                      ))}
+                    </div>
                   </div>
-                </button>
+                </article>
               ))}
             </div>
           </div>
