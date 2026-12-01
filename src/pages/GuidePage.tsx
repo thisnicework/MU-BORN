@@ -149,23 +149,34 @@ export default function GuidePage() {
 
           {/* 03. Sponsors */}
           <div className="space-y-8">
-            <SectionFolio index="03" title="OFFICIAL SPONSORS" meta="PARTNERS" />
+            <SectionFolio index="03" title="OFFICIAL SPONSORS" meta="3 PARTNERS" />
 
-            <div className="grid grid-cols-1 md:grid-cols-2 border-t border-l border-[#1D3C63]/16 bg-white">
+            <div className="grid grid-cols-1 lg:grid-cols-3 border-t border-l border-[#1D3C63]/16 bg-white">
               {SPONSORS.map((sp) => (
                 <div
                   key={sp.id}
-                  className="p-6 sm:p-8 border-r border-b border-[#1D3C63]/16 flex items-center gap-5"
+                  className="p-6 sm:p-7 border-r border-b border-[#1D3C63]/16 flex flex-col gap-5"
                 >
-                  <img
-                    src={sp.productImage}
-                    alt={sp.productName}
-                    className="w-20 h-20 object-cover border border-[#1D3C63]/12 shrink-0"
-                  />
-                  <div className="space-y-1">
-                    <img src={sp.logo} alt={sp.name} className="h-7 w-auto object-contain" />
-                    <div className="text-sm font-bold text-[#1D3C63]">{sp.productName}</div>
-                    <p className="text-xs text-[#1D3C63]/65">{sp.slogan}</p>
+                  <div className="flex items-center gap-4">
+                    <img
+                      src={sp.productImage}
+                      alt={sp.productName}
+                      className="w-18 h-18 object-cover border border-[#1D3C63]/12 shrink-0"
+                    />
+                    <div className="space-y-1.5 min-w-0">
+                      <img src={sp.logo} alt={sp.name} className="h-6 w-auto object-contain" />
+                      <div className="text-sm font-bold text-[#1D3C63] leading-snug">
+                        {sp.productName}
+                      </div>
+                    </div>
+                  </div>
+                  <div className="pt-4 border-t print-rule space-y-2">
+                    <p className="text-xs font-bold text-[#1D3C63] leading-relaxed">
+                      “{sp.slogan}”
+                    </p>
+                    <p className="text-xs text-[#1D3C63]/70 leading-[1.75]">
+                      {sp.description[0]}
+                    </p>
                   </div>
                 </div>
               ))}

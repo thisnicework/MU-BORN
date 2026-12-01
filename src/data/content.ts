@@ -279,6 +279,18 @@ export const SPONSORS = [
       "Bsori (비소리)는 생활용품/패션잡화 제조유통 통합브랜드로 친근하고 가성비 좋은 제품을 지속적으로 개발하며, 진실성 있는 고객 감동을 추구합니다.",
     ],
   },
+  {
+    id: "hooni",
+    name: "후니프린팅 (Huni Printing)",
+    slogan: "모든 것이 굿즈다, 모든 것이 즐겁다 (Everything is goods, Everything is good.)",
+    productName: "디지털 인쇄 제조 파트너 · 후니프린팅",
+    logo: "/media/sponsors/hooni-logo.png",
+    productImage: "/media/sponsors/hooni-emblem.webp",
+    accentBg: "from-[#F4F2FA] to-[#E8E3F6]",
+    description: [
+      "단순히 결과물을 찍어내는 인쇄소를 넘어, 고객의 아이디어와 순간이 의미 있는 형태로 완성되는 과정 전체를 함께 만드는 디지털 인쇄 제조 파트너. 후니프린팅은 ‘찍어내는 것’이 아니라, 만드는 즐거움과 받아보는 감동까지 설계합니다.",
+    ],
+  },
 ];
 
 export const VENUES = [
