@@ -8,6 +8,7 @@ import DinozPage from "@/pages/DinozPage";
 import SemokkeutPage from "@/pages/SemokkeutPage";
 import TicketsPage from "@/pages/TicketsPage";
 import CreativeTeamPage from "@/pages/CreativeTeamPage";
+import AdvisorsPage from "@/pages/AdvisorsPage";
 import GuidePage from "@/pages/GuidePage";
 import PhotoboothPage from "@/pages/PhotoboothPage";
 import AdminPage from "@/pages/AdminPage";
@@ -33,6 +34,7 @@ export default function App() {
           <Route path="/works/semokkeut" element={<SemokkeutPage />} />
           <Route path="/tickets" element={<TicketsPage />} />
           <Route path="/creative-team" element={<CreativeTeamPage />} />
+          <Route path="/advisors" element={<AdvisorsPage />} />
           <Route path="/guide" element={<GuidePage />} />
           <Route path="/photobooth" element={<PhotoboothPage />} />
           <Route path="/admin" element={<AdminPage />} />

@@ -40,6 +40,7 @@ export default function Footer() {
                 ["/works/dinoz", "창작뮤지컬 <다이노즈>"],
                 ["/works/semokkeut", "창작뮤지컬 <세상 모든 이야기의 끝>"],
                 ["/tickets", "티켓 예매 · 조회"],
+                ["/advisors", "지도교수 인사말"],
                 ["/creative-team", "CREATIVE TEAM"],
                 ["/photobooth", "뮤본네컷"],
               ].map(([href, label]) => (

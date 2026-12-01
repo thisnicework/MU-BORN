@@ -8,6 +8,7 @@ const NAV_ITEMS = [
   { href: "/muborn", label: "MU:BORN" },
   { href: "/works/dinoz", label: "다이노즈" },
   { href: "/works/semokkeut", label: "세상 모든 이야기의 끝" },
+  { href: "/advisors", label: "지도교수" },
   { href: "/creative-team", label: "CREATIVE TEAM" },
   { href: "/guide", label: "GUIDE" },
   { href: "/photobooth", label: "뮤본네컷" },
@@ -42,7 +43,7 @@ export default function Navbar() {
         </Link>
 
         {/* Swiss Editorial Underline Navigation */}
-        <nav className="hidden lg:flex items-center h-full gap-6">
+        <nav className="hidden lg:flex items-center h-full gap-4 xl:gap-6">
           {NAV_ITEMS.map((item) => {
             const active =
               item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
