@@ -168,8 +168,10 @@ export default function HeroVideo() {
                   alt="MU:BORN"
                   className="h-10 sm:h-12 w-auto object-contain"
                 />
-                <p className="text-[14.5px] text-white/85 max-w-xl leading-[1.75]">
-                  서울예술대학교 학사학위 창작뮤지컬 개발 과정 — 창작뮤지컬 &lt;다이노즈&gt; · &lt;세상 모든 이야기의 끝&gt;
+                <p className="text-[14.5px] text-white/85 max-w-2xl leading-[1.75]">
+                  서울예술대학교 학사학위 전공심화과정 공연창작학부 융합/심화창작프로덕션
+                  <br />
+                  - 뮤지컬 &lt;다이노즈&gt; · &lt;세상 모든 이야기의 끝&gt;
                 </p>
               </div>
 
