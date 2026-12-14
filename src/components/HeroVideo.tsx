@@ -102,8 +102,8 @@ export default function HeroVideo() {
         <div className="relative w-full h-[78vh] min-h-[540px] max-h-[820px] overflow-hidden bg-[#0B1729]">
           <video
             ref={videoRef}
-            src="/media/video/dinoz-trailer.mp4"
-            poster="/media/video/dinoz-poster-frame.webp"
+            src="/media/video/semokkeut-trailer.mp4"
+            poster="/media/video/semokkeut-poster-frame.webp"
             loop
             playsInline
             className="absolute inset-0 w-full h-full object-cover opacity-85"
@@ -161,7 +161,7 @@ export default function HeroVideo() {
                 <div className="flex items-center gap-3">
                   <span className="print-eyebrow text-[#FCF686]">2026 SEASON PROGRAM</span>
                   <span className="h-px w-8 bg-white/35" />
-                  <span className="print-eyebrow text-white/70">DINOZ TRAILER</span>
+                  <span className="print-eyebrow text-white/70">THE END OF EVERY STORY</span>
                 </div>
                 <img
                   src={LOGOS.mubornBlackWhiteOutline}
@@ -177,7 +177,7 @@ export default function HeroVideo() {
 
               <div className="lg:col-span-5 flex flex-col lg:flex-row lg:flex-wrap lg:justify-end items-start lg:items-center gap-2.5">
                 <Link
-                  to="/tickets?show=dinoz"
+                  to="/tickets?show=semokkeut"
                   className="inline-flex items-center gap-2 px-6 py-3.5 bg-[#FCF686] hover:bg-white text-[#1D3C63] font-bold text-sm transition-colors whitespace-nowrap"
                 >
                   <span>티켓 예매하기</span>
@@ -213,7 +213,9 @@ export default function HeroVideo() {
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between px-5 py-3 bg-[#1D3C63] text-white border-b border-white/15">
-              <span className="print-eyebrow text-[#FCF686]">DINOZ OFFICIAL TRAILER</span>
+              <span className="print-eyebrow text-[#FCF686]">
+                THE END OF EVERY STORY · OFFICIAL TRAILER
+              </span>
               <button
                 type="button"
                 onClick={() => setModalOpen(false)}
@@ -223,7 +225,7 @@ export default function HeroVideo() {
               </button>
             </div>
             <video
-              src="/media/video/dinoz-trailer.mp4"
+              src="/media/video/semokkeut-trailer.mp4"
               controls
               autoPlay
               playsInline
